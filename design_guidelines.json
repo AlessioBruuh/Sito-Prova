@@ -1,0 +1,120 @@
+{
+  "theme": "dark",
+  "project_info": {
+    "name": "Trendy Cremeria",
+    "concept": "Minimal but Luxury, Awwwards-level, Editorial, Day-to-night continuity"
+  },
+  "typography": {
+    "fonts": [
+      {
+        "family": "Cormorant Garamond",
+        "google_font_url": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400;1,500&display=swap",
+        "usage": "Primary headings, hero kinetic text, manifesto chapters. Embrace italics for elegant contrast."
+      },
+      {
+        "family": "Outfit",
+        "google_font_url": "https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500&display=swap",
+        "usage": "Body text, navigation, buttons, small labels, menus."
+      },
+      {
+        "family": "Italiana",
+        "google_font_url": "https://fonts.googleapis.com/css2?family=Italiana&display=swap",
+        "usage": "Editorial marquee and ultra-large display typography."
+      }
+    ],
+    "rules": {
+      "headings": "text-4xl to text-6xl+ with tracking-tight. Use Cormorant Garamond.",
+      "body": "text-base with leading-relaxed. Use Outfit.",
+      "labels": "Uppercase, tracking-[0.2em], text-xs. Use Outfit."
+    }
+  },
+  "colors": {
+    "backgrounds": {
+      "base": "#0A0908",
+      "surface": "#121110",
+      "elevated": "#1A1817"
+    },
+    "text": {
+      "primary": "#F4F0EB",
+      "secondary": "#A8A39D",
+      "muted": "#75716D"
+    },
+    "accents": {
+      "primary": "#D35400",
+      "primary_hover": "#E67E22",
+      "border": "#2C2A28",
+      "overlay": "rgba(10, 9, 8, 0.5)"
+    }
+  },
+  "visual_enhancers": {
+    "noise": "Required: Subtle grain overlay across the entire app (opacity 0.03, pointer-events-none, fixed).",
+    "borders": "1px solid #2C2A28 for structural bento grid lines and separators.",
+    "radius": "rounded-none or minimal rounded-sm (2px). Keep edges sharp for editorial luxury.",
+    "glassmorphism": "Used strictly for the sticky header: bg-[#0A0908]/70 backdrop-blur-xl border-b border-[#2C2A28]."
+  },
+  "layouts": {
+    "grid_system": "Asymmetrical Bento-style grid (md:grid-cols-12). Overlap images with typography.",
+    "spacing": "Ultra-generous. Use p-12, p-24, gap-12, gap-24. Embrace negative space.",
+    "hero": "100vh full-screen. Abstract/dark layout with bottom-anchored or center-aligned staggered kinetic text.",
+    "manifesto": "Numbered editorial sections with massive transparent background numerals."
+  },
+  "motion": {
+    "libraries": [
+      "framer-motion",
+      "@studio-freight/react-lenis",
+      "react-fast-marquee"
+    ],
+    "scroll": "Momentum scrolling via Lenis. Slower, smooth transition feel.",
+    "hero_reveal": "Framer Motion: Masked line-by-line reveal for hero typography. Container overflow-hidden, child animate y from 100% to 0%.",
+    "parallax": "Subtle 3D/Parallax image reveals (scale 1.1 -> 1.0 on scroll into view)."
+  },
+  "components": {
+    "Header": "Sticky, glassmorphism dark background. Nav links simple and elegant.",
+    "Hero": "Kinetic text, abstract dark background image (with heavy dark overlay) or solid dark color, scroll indicator.",
+    "ProductShowcase": "Bento grid with 4 categories (Gelato, Pizza, Cocktails, Breakfast). Spotlight photos with hover zoom inside clipped frames.",
+    "Marquee": "Slow, full-width editorial text string running horizontally.",
+    "Menu": "Clean, text-heavy editorial list. Minimal lines.",
+    "ContactForm": "Minimalist form. border-b only for inputs, no backgrounds. Floating labels if possible."
+  },
+  "image_urls": {
+    "hero_interior": {
+      "url": "https://images.unsplash.com/photo-1726835498689-b4f6dbcdbdfb?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2ODl8MHwxfHNlYXJjaHwzfHxsdXh1cnklMjBtb2Rlcm4lMjBjYWZlJTIwaW50ZXJpb3IlMjBkYXJrJTIwbW9vZHl8ZW58MHx8fHwxNzg1NDI0MTIyfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Luxury modern cafe interior, dark moody"
+    },
+    "product_gelato": {
+      "url": "https://images.unsplash.com/photo-1594900543396-760a9add24ee?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxNzV8MHwxfHNlYXJjaHwyfHxhcnRpc2FuYWwlMjBpY2UlMjBjcmVhbSUyMGRhcmslMjBiYWNrZ3JvdW5kfGVufDB8fHx8MTc4NTQyNDEzNXww&ixlib=rb-4.1.0&q=85",
+      "description": "Artisanal gelato on dark background"
+    },
+    "product_pizza": {
+      "url": "https://images.unsplash.com/photo-1693307089848-990642f46867?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwxfHxuZWFwb2xpdGFuJTIwcGl6emElMjBkYXJrJTIwZWxlZ2FudCUyMGxpZ2h0aW5nfGVufDB8fHx8MTc4NTQyNDEyMnww&ixlib=rb-4.1.0&q=85",
+      "description": "Neapolitan pizza in dark oven"
+    },
+    "product_cocktail": {
+      "url": "https://images.unsplash.com/photo-1626688445658-c948f32d68ba?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NTYxODF8MHwxfHNlYXJjaHwxfHxuZWdyb25pJTIwY29ja3RhaWwlMjBlbGVnYW50JTIwZGFyayUyMGJhY2tncm91bmR8ZW58MHx8fHwxNzg1NDI0MTIyfDA&ixlib=rb-4.1.0&q=85",
+      "description": "Negroni cocktail dark elegant"
+    },
+    "product_espresso": {
+      "url": "https://images.unsplash.com/photo-1762657425062-3817aaf24312?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NzR8MHwxfHNlYXJjaHwxfHxlc3ByZXNzbyUyMGNvZmZlZSUyMHBvdXIlMjBjaW5lbWF0aWMlMjBkYXJrfGVufDB8fHx8MTc4NTQyNDEyMnww&ixlib=rb-4.1.0&q=85",
+      "description": "Barista tamping coffee, dark cinematic"
+    }
+  },
+  "instructions_to_main_agent": [
+    "Install `framer-motion`, `@studio-freight/react-lenis` (or `lenis`), `react-fast-marquee`, `lucide-react`, `sonner`.",
+    "Add Google Fonts imports for Cormorant Garamond, Outfit, and Italiana in index.css.",
+    "Build a custom HTML/Tailwind layout using generic div/section elements. Avoid pre-built Shadcn structural cards for the marketing layout to keep it strictly custom.",
+    "Implement the global noise texture using an SVG data URI in index.css.",
+    "Ensure strict adherence to the dark color palette. DO NOT USE GRADIENTS unless specifically requested for the text overlay. Solid dark #0A0908 backgrounds.",
+    "Hero Section MUST feature the kinetic masked line-by-line reveal.",
+    "Provide 'data-testid' to all interactive and key elements."
+  ],
+  "UNIVERSAL_GUIDELINES_FOR_MAIN_AGENT": [
+    "You tend to converge toward generic outputs. Break conventions here. This is Awwwards level.",
+    "Do NOT apply global `transition: all`. Target specific properties.",
+    "Do NOT center-align the app container. Respect the natural flow.",
+    "Create depth with layered elements and z-index hierarchy.",
+    "Never use generic AI emojis.",
+    "Use 2-3x more spacing than feels normal. Generous padding creates luxury.",
+    "Implement crisp borders and minimalist hover micro-interactions.",
+    "Use sonner for toasts."
+  ]
+}
